@@ -1,80 +1,39 @@
 
-<h1 align="center">Hi 👋, I'm Gowthami Dande</h1>
-<h3 align="center">Computer Science Undergraduate | Full-Stack Developer | AI/ML Enthusiast</h3>
+# Gowthami Dande
 
-<p align="center">
-  <a href="https://github.com/dandegowthami">
-    <img src="https://komarev.com/ghpvc/?username=dandegowthami&label=Profile%20Views&color=blue&style=flat" alt="Profile views" />
-  </a>
-</p>
+Computer Science undergraduate at IIIT RGUKT RK Valley (2027), interested in AI Engineering and Software Development. Experienced in building full-stack applications and AI-based solutions using Python, React.js, Node.js, and Machine Learning technologies. Interested in learning new technologies and developing practical solutions to real-world problems.
 
----
+## Projects
 
-### 👩‍💻 About Me
+### 1. Multi-PDF RAG Chatbot
+- Developed a chatbot that answers user queries using information retrieved from multiple uploaded PDF documents.
+- Implemented PDF text extraction, document chunking, embeddings, and semantic search.
+- Integrated Groq-hosted Llama models to generate context-aware responses.
+- **Tech Stack:** Python, FastAPI, React, Sentence Transformers, ChromaDB, Groq API.
 
-- 🎓 B.Tech Computer Science student at IIIT RGUKT RK Valley (2027).
-- 💻 Interested in Full-Stack Development and Artificial Intelligence.
-- 🌱 Currently improving my skills in DSA, JavaScript, React and Generative AI.
-- 🚀 I enjoy building practical applications and learning new technologies.
-- 📫 Reach me at **gowthamidande26@gmail.com**
+### 2. InternConnect – Internship Management Platform
+- Built a full-stack platform connecting students with internship opportunities and recruiters.
+- Implemented REST APIs, JWT-based authentication, role-based access, and application tracking.
+- Designed database schemas and CRUD operations using MongoDB and Mongoose.
+- **Tech Stack:** React.js, Node.js, Express.js, MongoDB, Mongoose, JWT, Axios.
 
----
+### 3. Rising Waters – Flood Prediction System
+- Developed a machine learning application to predict flood risk using rainfall and environmental data.
+- Performed data preprocessing and trained multiple classification models.
+- Integrated the selected model into a Flask web application.
+- **Tech Stack:** Python, Flask, Scikit-learn, Pandas, NumPy.
 
-### 🛠️ Languages and Tools
+## Technical Skills
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,react,nodejs,express,mongodb,html,css,bootstrap,fastapi,flask,git,github,vscode" />
-</p>
+- **Programming Languages:** Python, JavaScript, SQL
+- **AI & LLMs:** Machine Learning, NLP, LLMs, RAG, LangChain, FastAPI
+- **Web Technologies:** React.js, Node.js, Express.js, HTML5, CSS3, Bootstrap, REST APIs
+- **Databases:** MongoDB, Mongoose, ChromaDB
+- **Core CS Fundamentals:** Data Structures and Algorithms, Object-Oriented Programming, DBMS, Operating Systems
+- **Developer Tools:** Git, GitHub, Postman, VS Code, Render
 
----
+## Connect With Me
 
-### 🚀 Featured Projects
-
-**1. InternConnect – Internship Management Platform**
-
-- Full-stack platform connecting students and recruiters.
-- Implemented JWT authentication, REST APIs and application management.
-- **Tech:** React, Node.js, Express.js, MongoDB.
-
-**2. Multi-PDF RAG Chatbot**
-
-- Chatbot that answers questions from uploaded PDF documents.
-- Implemented document processing, embeddings and semantic search.
-- **Tech:** Python, FastAPI, React, ChromaDB, Groq API.
-
-**3. Rising Waters – Flood Prediction System**
-
-- Machine learning application for predicting flood risk.
-- Trained and compared multiple classification models.
-- **Tech:** Python, Flask, Scikit-learn, Pandas, NumPy.
-
----
-
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dandegowthami&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dandegowthami&theme=tokyonight" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dandegowthami&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-### 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/dande-gowthami-bb652928b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/dandegowthami">
-    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
-  </a>
-  <a href="mailto:gowthamidande26@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
-  </a>
-</p>
-
-<p align="center">✨ Thanks for visiting my profile! ✨</p>
+- **LinkedIn:** [Gowthami Dande](https://www.linkedin.com/in/dande-gowthami-bb652928b/)
+- **GitHub:** [dandegowthami](https://github.com/dandegowthami)
+- **Email:** [gowthamidande26@gmail.com](mailto:gowthamidande26@gmail.com)
